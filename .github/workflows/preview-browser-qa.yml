@@ -1,0 +1,42 @@
+name: Preview browser QA
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'preview/**'
+      - 'qa/**'
+      - '.github/workflows/preview-browser-qa.yml'
+permissions:
+  contents: read
+jobs:
+  chromium:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install pinned browser test dependency
+        run: |
+          npm install --no-save --ignore-scripts playwright@1.52.0
+          npx playwright install --with-deps chromium
+      - name: Run local preview in Chromium
+        run: |
+          python3 -m http.server 8000 > server.log 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid" || true' EXIT
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8000/preview/ >/dev/null && break; sleep 1; done
+          set -o pipefail
+          node qa/preview-browser.mjs 2>&1 | tee browser-qa.log
+      - name: Preserve screenshots and test log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: preview-browser-qa
+          path: |
+            atlas-*.png
+            browser-qa.log
+            server.log
+          retention-days: 7
