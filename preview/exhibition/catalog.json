@@ -1,0 +1,96 @@
+{
+  "exhibition": "山海营造",
+  "version": "V0.29",
+  "works": [
+    {
+      "id": "FW-A001",
+      "title": "山海图卷",
+      "type": "城市总图",
+      "asset": "../assets/city-isometric.svg",
+      "description": "统一等距投影呈现半岛、街区、山海和17处地标。",
+      "venue": "../",
+      "provenance": "风物长新公开建设美术资产",
+      "status": "公开展陈"
+    },
+    {
+      "id": "FW-A002",
+      "title": "通途中央站",
+      "type": "建筑研究",
+      "asset": "../assets/station.svg",
+      "description": "民族形式屋顶、中央钟楼与铁路门户。",
+      "venue": "../public/?site=station",
+      "provenance": "风物长新公开建设美术资产",
+      "status": "公开展陈"
+    },
+    {
+      "id": "FW-A003",
+      "title": "朝晖美术馆",
+      "type": "建筑研究",
+      "asset": "../assets/gallery.svg",
+      "description": "冬宫装饰语言与古典庭院秩序的原创转化。",
+      "venue": "../gallery/",
+      "provenance": "风物长新公开建设美术资产",
+      "status": "公开展陈"
+    },
+    {
+      "id": "FW-A004",
+      "title": "天舒金色主厅",
+      "type": "空间研究",
+      "asset": "../assets/interiors/music.svg",
+      "description": "古典包厢、管风琴、藻井与红绒座席。",
+      "venue": "../music/",
+      "provenance": "风物长新公开建设美术资产",
+      "status": "公开展陈"
+    },
+    {
+      "id": "FW-A005",
+      "title": "大观主阅览厅",
+      "type": "空间研究",
+      "asset": "../assets/interiors/library.svg",
+      "description": "传统梁架、木质书墙和阅览桌。",
+      "venue": "../library/",
+      "provenance": "风物长新公开建设美术资产",
+      "status": "公开展陈"
+    },
+    {
+      "id": "FW-A006",
+      "title": "东溟海洋大厅",
+      "type": "空间研究",
+      "asset": "../assets/interiors/aquarium.svg",
+      "description": "海洋展窗与钢玻采光结构。",
+      "venue": "../aquarium/",
+      "provenance": "风物长新公开建设美术资产",
+      "status": "公开展陈"
+    },
+    {
+      "id": "FW-A007",
+      "title": "翠微山巡天台",
+      "type": "建筑研究",
+      "asset": "../assets/observatory.svg",
+      "description": "山地平台与三座观测穹顶。",
+      "venue": "../observatory/",
+      "provenance": "风物长新公开建设美术资产",
+      "status": "公开展陈"
+    },
+    {
+      "id": "FW-A008",
+      "title": "同春园 · 温室与水院",
+      "type": "景观研究",
+      "asset": "../assets/interiors/park.svg",
+      "description": "苏式园林与钢玻温室的空间组合。",
+      "venue": "../public/?site=park",
+      "provenance": "风物长新公开建设美术资产",
+      "status": "公开展陈"
+    },
+    {
+      "id": "FW-A009",
+      "title": "造物局",
+      "type": "建筑研究",
+      "asset": "../assets/lab.svg",
+      "description": "构成主义塔楼、红砖车间及工业采光屋顶。",
+      "venue": "../lab/",
+      "provenance": "风物长新公开建设美术资产",
+      "status": "公开展陈"
+    }
+  ]
+}
